@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:08:08.006015+08:00",
+  "generated_at": "2026-12-09T13:59:48.187213+08:00",
   "market_regime": "normal",
   "stocks": {
     "2330": {
@@ -7,42 +7,42 @@
       "name": "台積電",
       "industry": "半導體-晶圓代工",
       "technical": {
-        "price": null,
-        "rsi": 42.0647,
+        "price": 2120.0,
+        "rsi": 40.7714,
         "macd": {
-          "macd": -24.4763,
-          "signal": -35.85,
-          "histogram": 11.3737,
+          "macd": -35.0802,
+          "signal": -36.5573,
+          "histogram": 1.4771,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 2393.8197,
+          "middle": 2196.0,
+          "lower": 1998.1803,
+          "pct_b": 0.3079,
+          "bandwidth": 0.1802
         },
         "kdj": {
-          "k": 64.776,
-          "d": 70.2894,
-          "j": 53.749
+          "k": 33.7236,
+          "d": 52.8332,
+          "j": -4.4958
         },
-        "atr": 87.2514,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 80.5657,
+        "atr_pct": 3.8003,
+        "support": 2037.77,
+        "resistance": 2198.9,
+        "ma60": 2344.899,
         "volume": {
-          "ratio": 0.923,
-          "avg_20": 41686529.75,
-          "latest": 38474708.0
+          "ratio": 0.6325,
+          "avg_20": 41375810.6,
+          "latest": 26171302.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 2193.0,
+          "ma_long": 2196.0,
           "golden_cross": false,
-          "death_cross": false,
+          "death_cross": true,
           "bullish": false
         },
         "tech_score": 50,
@@ -51,7 +51,7 @@
       "fundamental": {
         "score": 50,
         "pe_fair": 20,
-        "pe_actual": 21.8529,
+        "pe_actual": 21.8512,
         "yoy_change": null,
         "mom_change": null
       },
@@ -73,36 +73,36 @@
         ]
       },
       "total_score": {
-        "total": 52.5,
+        "total": 53.8,
         "fundamental_score": 50,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 75,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 2037.77,
+          "high": 2198.9,
+          "range_pct": 7.6
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 1696.0,
+          "high": 2544.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "台積電指標中性，建議持有觀察",
-        "total_score": 52.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 53.8,
+        "target_low": 2037.77,
+        "target_high": 2198.9
       },
       "sentiment": {
         "score": 50,
@@ -127,40 +127,40 @@
       "name": "鴻海",
       "industry": "電子代工-EMS",
       "technical": {
-        "price": null,
-        "rsi": 41.9571,
+        "price": 215.5,
+        "rsi": 43.0654,
         "macd": {
-          "macd": -4.7447,
-          "signal": -5.4457,
-          "histogram": 0.701,
+          "macd": -4.8955,
+          "signal": -5.3483,
+          "histogram": 0.4528,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 239.422,
+          "middle": 221.0,
+          "lower": 202.578,
+          "pct_b": 0.3507,
+          "bandwidth": 0.1667
         },
         "kdj": {
-          "k": 56.038,
-          "d": 60.8782,
-          "j": 46.3575
+          "k": 38.5632,
+          "d": 50.6824,
+          "j": 14.3247
         },
-        "atr": 9.9349,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 9.3982,
+        "atr_pct": 4.3611,
+        "support": 206.27,
+        "resistance": 225.06,
+        "ma60": 238.0417,
         "volume": {
-          "ratio": 0.6913,
-          "avg_20": 44468687.0,
-          "latest": 30740991.0
+          "ratio": 0.4812,
+          "avg_20": 44332230.4,
+          "latest": 21333605.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 219.5,
+          "ma_long": 221.0,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -171,7 +171,7 @@
       "fundamental": {
         "score": 60,
         "pe_fair": 15,
-        "pe_actual": 13.2156,
+        "pe_actual": 13.1242,
         "yoy_change": null,
         "mom_change": null
       },
@@ -189,36 +189,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 54.0,
+        "total": 53.0,
         "fundamental_score": 60,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 206.27,
+          "high": 225.06,
+          "range_pct": 8.72
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 172.4,
+          "high": 258.6
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "鴻海指標中性，建議持有觀察",
-        "total_score": 54.0,
-        "target_low": null,
-        "target_high": null
+        "total_score": 53.0,
+        "target_low": 206.27,
+        "target_high": 225.06
       },
       "sentiment": {
         "score": 50,
@@ -243,42 +243,42 @@
       "name": "聯發科",
       "industry": "半導體-IC設計",
       "technical": {
-        "price": null,
-        "rsi": 45.791,
+        "price": 3605.0,
+        "rsi": 44.1633,
         "macd": {
-          "macd": -48.6253,
-          "signal": -72.3805,
-          "histogram": 23.7553,
+          "macd": -65.6907,
+          "signal": -70.5685,
+          "histogram": 4.8778,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 4209.2483,
+          "middle": 3820.5,
+          "lower": 3431.7517,
+          "pct_b": 0.2228,
+          "bandwidth": 0.2035
         },
         "kdj": {
-          "k": 45.005,
-          "d": 56.1112,
-          "j": 22.7928
+          "k": 27.1782,
+          "d": 42.6713,
+          "j": -3.808
         },
-        "atr": 284.3688,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 272.1078,
+        "atr_pct": 7.5481,
+        "support": 3394.56,
+        "resistance": 3938.77,
+        "ma60": 4203.6667,
         "volume": {
-          "ratio": 0.65,
-          "avg_20": 12411503.9,
-          "latest": 8067212.0
+          "ratio": 0.6581,
+          "avg_20": 12296332.95,
+          "latest": 8091954.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 3790.0,
+          "ma_long": 3820.5,
           "golden_cross": false,
-          "death_cross": false,
+          "death_cross": true,
           "bullish": false
         },
         "tech_score": 50,
@@ -287,7 +287,7 @@
       "fundamental": {
         "score": 30,
         "pe_fair": 20,
-        "pe_actual": 60.6913,
+        "pe_actual": 55.6585,
         "yoy_change": null,
         "mom_change": null
       },
@@ -309,36 +309,36 @@
         ]
       },
       "total_score": {
-        "total": 44.5,
+        "total": 47.8,
         "fundamental_score": 30,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 75,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 3394.56,
+          "high": 3938.77,
+          "range_pct": 15.1
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 2884.0,
+          "high": 4326.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "聯發科指標中性，建議持有觀察",
-        "total_score": 44.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 47.8,
+        "target_low": 3394.56,
+        "target_high": 3938.77
       },
       "sentiment": {
         "score": 50,
@@ -363,40 +363,40 @@
       "name": "廣達",
       "industry": "電子代工-伺服器",
       "technical": {
-        "price": null,
-        "rsi": 40.1411,
+        "price": 268.5,
+        "rsi": 42.4189,
         "macd": {
-          "macd": -8.847,
-          "signal": -10.1171,
-          "histogram": 1.2701,
+          "macd": -8.4222,
+          "signal": -9.9017,
+          "histogram": 1.4795,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 287.1386,
+          "middle": 269.675,
+          "lower": 252.2114,
+          "pct_b": 0.4664,
+          "bandwidth": 0.1295
         },
         "kdj": {
-          "k": 53.1676,
-          "d": 62.7382,
-          "j": 34.0265
+          "k": 41.0904,
+          "d": 51.4223,
+          "j": 20.4264
         },
-        "atr": 12.0388,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 11.2915,
+        "atr_pct": 4.2054,
+        "support": 256.88,
+        "resistance": 279.46,
+        "ma60": 306.225,
         "volume": {
-          "ratio": 0.4554,
-          "avg_20": 14836452.45,
-          "latest": 6755856.0
+          "ratio": 0.4997,
+          "avg_20": 14605408.55,
+          "latest": 7297815.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 269.0,
+          "ma_long": 269.675,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -407,7 +407,7 @@
       "fundamental": {
         "score": 60,
         "pe_fair": 15,
-        "pe_actual": 12.0807,
+        "pe_actual": 11.9652,
         "yoy_change": null,
         "mom_change": null
       },
@@ -428,36 +428,36 @@
         ]
       },
       "total_score": {
-        "total": 55.5,
+        "total": 55.2,
         "fundamental_score": 60,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 65,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 256.88,
+          "high": 279.46,
+          "range_pct": 8.41
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 214.8,
+          "high": 322.2
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "廣達指標中性，建議持有觀察",
-        "total_score": 55.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 55.2,
+        "target_low": 256.88,
+        "target_high": 279.46
       },
       "sentiment": {
         "score": 50,
@@ -482,51 +482,51 @@
       "name": "台達電",
       "industry": "電源管理-散熱",
       "technical": {
-        "price": null,
-        "rsi": 41.4121,
+        "price": 1040.0,
+        "rsi": 38.3782,
         "macd": {
-          "macd": -65.476,
-          "signal": -89.6783,
-          "histogram": 24.2024,
+          "macd": -67.8309,
+          "signal": -85.2379,
+          "histogram": 17.407,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 1281.599,
+          "middle": 1103.75,
+          "lower": 925.901,
+          "pct_b": 0.3208,
+          "bandwidth": 0.3223
         },
         "kdj": {
-          "k": 61.5204,
-          "d": 69.5952,
-          "j": 45.3709
+          "k": 32.7645,
+          "d": 52.179,
+          "j": -6.0644
         },
-        "atr": 97.3426,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 91.2791,
+        "atr_pct": 8.7768,
+        "support": 957.05,
+        "resistance": 1139.61,
+        "ma60": 1459.5833,
         "volume": {
-          "ratio": 0.7928,
-          "avg_20": 19631636.4,
-          "latest": 15563722.0
+          "ratio": 0.5736,
+          "avg_20": 19168958.85,
+          "latest": 10994764.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 1126.0,
+          "ma_long": 1103.75,
           "golden_cross": false,
           "death_cross": false,
-          "bullish": false
+          "bullish": true
         },
-        "tech_score": 50,
-        "verdict": "中性"
+        "tech_score": 68,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 30,
         "pe_fair": 15,
-        "pe_actual": 32.3406,
+        "pe_actual": 31.2876,
         "yoy_change": null,
         "mom_change": null
       },
@@ -547,36 +547,36 @@
         ]
       },
       "total_score": {
-        "total": 43.5,
+        "total": 51.6,
         "fundamental_score": 30,
         "chip_score": 50,
-        "tech_score": 50,
+        "tech_score": 68,
         "industry_score": 65,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 957.05,
+          "high": 1139.61,
+          "range_pct": 17.55
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 832.0,
+          "high": 1248.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "台達電指標中性，建議持有觀察",
-        "total_score": 43.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 51.6,
+        "target_low": 957.05,
+        "target_high": 1139.61
       },
       "sentiment": {
         "score": 50,
@@ -601,51 +601,51 @@
       "name": "日月光投控",
       "industry": "半導體-封測",
       "technical": {
-        "price": null,
-        "rsi": 46.5904,
+        "price": 527.0,
+        "rsi": 44.1992,
         "macd": {
-          "macd": -15.1262,
-          "signal": -23.1606,
-          "histogram": 8.0343,
+          "macd": -16.0017,
+          "signal": -21.9617,
+          "histogram": 5.96,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 614.6427,
+          "middle": 538.0,
+          "lower": 461.3573,
+          "pct_b": 0.4282,
+          "bandwidth": 0.2849
         },
         "kdj": {
-          "k": 66.2635,
-          "d": 67.3703,
-          "j": 64.0498
+          "k": 44.5462,
+          "d": 57.4176,
+          "j": 18.8034
         },
-        "atr": 41.2157,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 38.2287,
+        "atr_pct": 7.254,
+        "support": 490.1,
+        "resistance": 566.56,
+        "ma60": 622.8833,
         "volume": {
-          "ratio": 0.6839,
-          "avg_20": 24328438.95,
-          "latest": 16637719.0
+          "ratio": 0.4549,
+          "avg_20": 23902487.9,
+          "latest": 10872153.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 554.8,
+          "ma_long": 538.0,
           "golden_cross": false,
           "death_cross": false,
-          "bullish": false
+          "bullish": true
         },
-        "tech_score": 50,
-        "verdict": "中性"
+        "tech_score": 60,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 30,
         "pe_fair": 20,
-        "pe_actual": 32.7649,
+        "pe_actual": 32.095,
         "yoy_change": null,
         "mom_change": null
       },
@@ -667,36 +667,36 @@
         ]
       },
       "total_score": {
-        "total": 44.5,
+        "total": 50.8,
         "fundamental_score": 30,
         "chip_score": 50,
-        "tech_score": 50,
+        "tech_score": 60,
         "industry_score": 75,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 490.1,
+          "high": 566.56,
+          "range_pct": 14.51
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 421.6,
+          "high": 632.4
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "日月光投控指標中性，建議持有觀察",
-        "total_score": 44.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 50.8,
+        "target_low": 490.1,
+        "target_high": 566.56
       },
       "sentiment": {
         "score": 50,
@@ -721,51 +721,51 @@
       "name": "富邦金",
       "industry": "金融-金控",
       "technical": {
-        "price": null,
-        "rsi": 32.342,
+        "price": 123.0,
+        "rsi": 31.2402,
         "macd": {
-          "macd": -5.9465,
-          "signal": -4.9283,
-          "histogram": -1.0181,
+          "macd": -6.9365,
+          "signal": -5.3877,
+          "histogram": -1.5488,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 161.6773,
+          "middle": 140.075,
+          "lower": 118.4727,
+          "pct_b": 0.1048,
+          "bandwidth": 0.3084
         },
         "kdj": {
-          "k": 26.4461,
-          "d": 39.744,
-          "j": -0.1496
+          "k": 15.792,
+          "d": 27.2258,
+          "j": -7.0756
         },
-        "atr": 6.6834,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 6.2651,
+        "atr_pct": 5.0936,
+        "support": 116.57,
+        "resistance": 129.1,
+        "ma60": 150.2,
         "volume": {
-          "ratio": 0.6459,
-          "avg_20": 26222814.7,
-          "latest": 16937947.0
+          "ratio": 0.7448,
+          "avg_20": 26078798.0,
+          "latest": 19423176.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 128.1,
+          "ma_long": 140.075,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 48,
-        "verdict": "中性"
+        "tech_score": 63,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 40,
         "pe_fair": 12,
-        "pe_actual": 15.6679,
+        "pe_actual": 15.3558,
         "yoy_change": null,
         "mom_change": null
       },
@@ -783,36 +783,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 45.6,
+        "total": 50.9,
         "fundamental_score": 40,
         "chip_score": 50,
-        "tech_score": 48,
+        "tech_score": 63,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 116.57,
+          "high": 129.1,
+          "range_pct": 10.19
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 98.4,
+          "high": 147.6
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "富邦金指標中性，建議持有觀察",
-        "total_score": 45.6,
-        "target_low": null,
-        "target_high": null
+        "total_score": 50.9,
+        "target_low": 116.57,
+        "target_high": 129.1
       },
       "sentiment": {
         "score": 50,
@@ -837,51 +837,51 @@
       "name": "國泰金",
       "industry": "金融-金控",
       "technical": {
-        "price": null,
-        "rsi": 34.5042,
+        "price": 93.6,
+        "rsi": 35.6536,
         "macd": {
-          "macd": -3.5337,
-          "signal": -2.966,
-          "histogram": -0.5677,
+          "macd": -3.9669,
+          "signal": -3.167,
+          "histogram": -0.7999,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 115.464,
+          "middle": 102.74,
+          "lower": 90.016,
+          "pct_b": 0.1408,
+          "bandwidth": 0.2477
         },
         "kdj": {
-          "k": 31.0438,
-          "d": 44.0395,
-          "j": 5.0526
+          "k": 22.3233,
+          "d": 33.0948,
+          "j": 0.7804
         },
-        "atr": 4.899,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 4.6895,
+        "atr_pct": 5.0101,
+        "support": 88.48,
+        "resistance": 97.86,
+        "ma60": 109.1883,
         "volume": {
-          "ratio": 0.3134,
-          "avg_20": 46758596.65,
-          "latest": 14652383.0
+          "ratio": 0.5757,
+          "avg_20": 46932766.0,
+          "latest": 27017259.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 95.98,
+          "ma_long": 102.74,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 48,
+        "tech_score": 58,
         "verdict": "中性"
       },
       "fundamental": {
-        "score": 40,
+        "score": 50,
         "pe_fair": 12,
-        "pe_actual": 14.5053,
+        "pe_actual": 14.3119,
         "yoy_change": null,
         "mom_change": null
       },
@@ -899,36 +899,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 45.6,
-        "fundamental_score": 40,
+        "total": 52.4,
+        "fundamental_score": 50,
         "chip_score": 50,
-        "tech_score": 48,
+        "tech_score": 58,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 88.48,
+          "high": 97.86,
+          "range_pct": 10.02
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 74.88,
+          "high": 112.32
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "國泰金指標中性，建議持有觀察",
-        "total_score": 45.6,
-        "target_low": null,
-        "target_high": null
+        "total_score": 52.4,
+        "target_low": 88.48,
+        "target_high": 97.86
       },
       "sentiment": {
         "score": 50,
@@ -953,51 +953,51 @@
       "name": "中信金",
       "industry": "金融-金控",
       "technical": {
-        "price": null,
-        "rsi": 33.1902,
+        "price": 60.4,
+        "rsi": 32.5386,
         "macd": {
-          "macd": -2.4031,
-          "signal": -1.672,
-          "histogram": -0.7311,
+          "macd": -2.8859,
+          "signal": -1.9357,
+          "histogram": -0.9502,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 79.806,
+          "middle": 68.785,
+          "lower": 57.764,
+          "pct_b": 0.1196,
+          "bandwidth": 0.3204
         },
         "kdj": {
-          "k": 18.7178,
-          "d": 30.2355,
-          "j": -4.3175
+          "k": 10.7077,
+          "d": 20.4675,
+          "j": -8.812
         },
-        "atr": 3.2267,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 2.9622,
+        "atr_pct": 4.9043,
+        "support": 57.84,
+        "resistance": 63.76,
+        "ma60": 70.63,
         "volume": {
-          "ratio": 0.6082,
-          "avg_20": 62920257.05,
-          "latest": 38270983.0
+          "ratio": 0.6071,
+          "avg_20": 62804542.1,
+          "latest": 38130484.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 62.48,
+          "ma_long": 68.785,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 53,
-        "verdict": "中性"
+        "tech_score": 63,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 40,
         "pe_fair": 12,
-        "pe_actual": 15.197,
+        "pe_actual": 14.8768,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1015,36 +1015,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 46.6,
+        "total": 50.9,
         "fundamental_score": 40,
         "chip_score": 50,
-        "tech_score": 53,
+        "tech_score": 63,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 57.84,
+          "high": 63.76,
+          "range_pct": 9.8
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 48.32,
+          "high": 72.48
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "中信金指標中性，建議持有觀察",
-        "total_score": 46.6,
-        "target_low": null,
-        "target_high": null
+        "total_score": 50.9,
+        "target_low": 57.84,
+        "target_high": 63.76
       },
       "sentiment": {
         "score": 50,
@@ -1069,51 +1069,51 @@
       "name": "兆豐金",
       "industry": "金融-官股金控",
       "technical": {
-        "price": null,
-        "rsi": 37.0032,
+        "price": 45.5,
+        "rsi": 35.071,
         "macd": {
-          "macd": -1.504,
-          "signal": -1.0809,
-          "histogram": -0.4231,
+          "macd": -1.7983,
+          "signal": -1.2496,
+          "histogram": -0.5488,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 57.0731,
+          "middle": 50.32,
+          "lower": 43.5669,
+          "pct_b": 0.1431,
+          "bandwidth": 0.2684
         },
         "kdj": {
-          "k": 11.1776,
-          "d": 15.2613,
-          "j": 3.0102
+          "k": 12.2142,
+          "d": 12.7034,
+          "j": 11.2359
         },
-        "atr": 2.2956,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 2.1793,
+        "atr_pct": 4.7897,
+        "support": 42.92,
+        "resistance": 47.28,
+        "ma60": 51.4417,
         "volume": {
-          "ratio": 0.4352,
-          "avg_20": 54745798.45,
-          "latest": 23827854.0
+          "ratio": 0.3857,
+          "avg_20": 54185844.95,
+          "latest": 20902160.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 46.57,
+          "ma_long": 50.32,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 48,
+        "tech_score": 58,
         "verdict": "中性"
       },
       "fundamental": {
         "score": 30,
         "pe_fair": 12,
-        "pe_actual": 19.2797,
+        "pe_actual": 19.697,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1131,36 +1131,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 41.6,
+        "total": 46.4,
         "fundamental_score": 30,
         "chip_score": 50,
-        "tech_score": 48,
+        "tech_score": 58,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 42.92,
+          "high": 47.28,
+          "range_pct": 9.58
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 36.4,
+          "high": 54.6
         }
       },
       "recommendation": {
-        "action": "cautious",
-        "label": "謹慎操作",
-        "reason": "兆豐金部分指標轉弱，建議減少部位",
-        "total_score": 41.6,
-        "target_low": null,
-        "target_high": null
+        "action": "hold",
+        "label": "持有觀望",
+        "reason": "兆豐金指標中性，建議持有觀察",
+        "total_score": 46.4,
+        "target_low": 42.92,
+        "target_high": 47.28
       },
       "sentiment": {
         "score": 50,
@@ -1185,40 +1185,40 @@
       "name": "聯電",
       "industry": "半導體-晶圓代工",
       "technical": {
-        "price": null,
-        "rsi": 39.4659,
+        "price": 86.5,
+        "rsi": 38.968,
         "macd": {
-          "macd": -6.3482,
-          "signal": -7.5803,
-          "histogram": 1.2321,
+          "macd": -6.0925,
+          "signal": -7.2934,
+          "histogram": 1.2009,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 101.6862,
+          "middle": 91.435,
+          "lower": 81.1838,
+          "pct_b": 0.2593,
+          "bandwidth": 0.2242
         },
         "kdj": {
-          "k": 44.3684,
-          "d": 52.153,
-          "j": 28.7993
+          "k": 32.3655,
+          "d": 42.9286,
+          "j": 11.2393
         },
-        "atr": 6.3908,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 5.963,
+        "atr_pct": 6.8936,
+        "support": 81.0,
+        "resistance": 92.93,
+        "ma60": 119.5717,
         "volume": {
-          "ratio": 0.5765,
-          "avg_20": 132276445.0,
-          "latest": 76258061.0
+          "ratio": 0.4479,
+          "avg_20": 130944068.7,
+          "latest": 58650259.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 89.74,
+          "ma_long": 91.435,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -1229,7 +1229,7 @@
       "fundamental": {
         "score": 70,
         "pe_fair": 20,
-        "pe_actual": 13.2687,
+        "pe_actual": 12.9104,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1257,21 +1257,21 @@
         "tech_score": 58,
         "industry_score": 75,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 81.0,
+          "high": 92.93,
+          "range_pct": 13.79
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 69.2,
+          "high": 103.8
         }
       },
       "recommendation": {
@@ -1279,8 +1279,8 @@
         "label": "逢低布局",
         "reason": "聯電整體評分偏多，適合分批進場",
         "total_score": 62.1,
-        "target_low": null,
-        "target_high": null
+        "target_low": 81.0,
+        "target_high": 92.93
       },
       "sentiment": {
         "score": 50,
@@ -1305,40 +1305,40 @@
       "name": "大立光",
       "industry": "光學鏡頭",
       "technical": {
-        "price": null,
-        "rsi": 41.9169,
+        "price": 4290.0,
+        "rsi": 43.7237,
         "macd": {
-          "macd": -285.8283,
-          "signal": -345.5858,
-          "histogram": 59.7574,
+          "macd": -268.1842,
+          "signal": -332.8974,
+          "histogram": 64.7132,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 5220.7661,
+          "middle": 4372.75,
+          "lower": 3524.7339,
+          "pct_b": 0.4512,
+          "bandwidth": 0.3879
         },
         "kdj": {
-          "k": 53.4506,
-          "d": 59.5498,
-          "j": 41.2524
+          "k": 40.0679,
+          "d": 49.6324,
+          "j": 20.9389
         },
-        "atr": 404.5451,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 389.1539,
+        "atr_pct": 9.0712,
+        "support": 3885.85,
+        "resistance": 4664.15,
+        "ma60": 5503.3333,
         "volume": {
-          "ratio": 0.6356,
-          "avg_20": 2116509.8,
-          "latest": 1345307.0
+          "ratio": 0.5311,
+          "avg_20": 2087158.55,
+          "latest": 1108440.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 4340.0,
+          "ma_long": 4372.75,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -1349,7 +1349,7 @@
       "fundamental": {
         "score": 30,
         "pe_fair": 15,
-        "pe_actual": 24.7832,
+        "pe_actual": 25.1348,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1367,36 +1367,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 42.0,
+        "total": 44.0,
         "fundamental_score": 30,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 3885.85,
+          "high": 4664.15,
+          "range_pct": 18.14
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 3432.0,
+          "high": 5148.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "大立光指標中性，建議持有觀察",
-        "total_score": 42.0,
-        "target_low": null,
-        "target_high": null
+        "total_score": 44.0,
+        "target_low": 3885.85,
+        "target_high": 4664.15
       },
       "sentiment": {
         "score": 50,
@@ -1421,51 +1421,51 @@
       "name": "中華電",
       "industry": "電信",
       "technical": {
-        "price": null,
-        "rsi": 60.535,
+        "price": 167.0,
+        "rsi": 60.9982,
         "macd": {
-          "macd": 1.5297,
-          "signal": 2.0631,
-          "histogram": -0.5334,
+          "macd": 1.7078,
+          "signal": 1.9867,
+          "histogram": -0.2789,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 167.9487,
+          "middle": 163.95,
+          "lower": 159.9513,
+          "pct_b": 0.8814,
+          "bandwidth": 0.0488
         },
         "kdj": {
-          "k": 38.8834,
-          "d": 34.5958,
-          "j": 47.4586
+          "k": 53.6063,
+          "d": 42.9938,
+          "j": 74.8313
         },
-        "atr": 4.6583,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 4.5344,
+        "atr_pct": 2.7152,
+        "support": 161.8,
+        "resistance": 170.87,
+        "ma60": 155.4333,
         "volume": {
-          "ratio": 0.5274,
-          "avg_20": 29386983.15,
-          "latest": 15497691.0
+          "ratio": 0.4337,
+          "avg_20": 29437810.75,
+          "latest": 12768645.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 163.6,
+          "ma_long": 163.95,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 35,
+        "tech_score": 25,
         "verdict": "偏空"
       },
       "fundamental": {
         "score": 30,
         "pe_fair": 15,
-        "pe_actual": 30.239,
+        "pe_actual": 30.6985,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1483,10 +1483,10 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 39.0,
+        "total": 37.0,
         "fundamental_score": 30,
         "chip_score": 50,
-        "tech_score": 35,
+        "tech_score": 25,
         "industry_score": 50,
         "weights_used": {
           "fundamental": 0.4,
@@ -1497,22 +1497,22 @@
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 161.8,
+          "high": 170.87,
+          "range_pct": 5.43
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 133.6,
+          "high": 200.4
         }
       },
       "recommendation": {
         "action": "cautious",
         "label": "謹慎操作",
         "reason": "中華電部分指標轉弱，建議減少部位",
-        "total_score": 39.0,
-        "target_low": null,
-        "target_high": null
+        "total_score": 37.0,
+        "target_low": 161.8,
+        "target_high": 170.87
       },
       "sentiment": {
         "score": 50,
@@ -1537,40 +1537,40 @@
       "name": "統一",
       "industry": "食品-通路",
       "technical": {
-        "price": null,
-        "rsi": 41.8382,
+        "price": 78.0,
+        "rsi": 52.2979,
         "macd": {
-          "macd": -0.455,
-          "signal": -0.2554,
-          "histogram": -0.1996,
+          "macd": -0.2398,
+          "signal": -0.2278,
+          "histogram": -0.012,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 80.0272,
+          "middle": 77.47,
+          "lower": 74.9128,
+          "pct_b": 0.6036,
+          "bandwidth": 0.066
         },
         "kdj": {
-          "k": 23.2809,
-          "d": 34.3898,
-          "j": 1.0631
+          "k": 44.0896,
+          "d": 37.4423,
+          "j": 57.3842
         },
-        "atr": 2.2193,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 2.1764,
+        "atr_pct": 2.7902,
+        "support": 75.36,
+        "resistance": 79.71,
+        "ma60": 77.0567,
         "volume": {
-          "ratio": 0.4653,
-          "avg_20": 16290269.3,
-          "latest": 7579839.0
+          "ratio": 0.521,
+          "avg_20": 16107113.85,
+          "latest": 8392108.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 76.78,
+          "ma_long": 77.47,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -1581,7 +1581,7 @@
       "fundamental": {
         "score": 50,
         "pe_fair": 18,
-        "pe_actual": 18.5238,
+        "pe_actual": 18.0556,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1613,13 +1613,13 @@
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 75.36,
+          "high": 79.71,
+          "range_pct": 5.58
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 62.4,
+          "high": 93.6
         }
       },
       "recommendation": {
@@ -1627,8 +1627,8 @@
         "label": "持有觀望",
         "reason": "統一指標中性，建議持有觀察",
         "total_score": 48.0,
-        "target_low": null,
-        "target_high": null
+        "target_low": 75.36,
+        "target_high": 79.71
       },
       "sentiment": {
         "score": 50,
@@ -1653,40 +1653,40 @@
       "name": "中鋼",
       "industry": "鋼鐵",
       "technical": {
-        "price": null,
-        "rsi": 41.0188,
+        "price": 17.55,
+        "rsi": 44.6668,
         "macd": {
-          "macd": -0.3618,
-          "signal": -0.3795,
-          "histogram": 0.0177,
+          "macd": -0.321,
+          "signal": -0.3663,
+          "histogram": 0.0453,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 18.5771,
+          "middle": 17.635,
+          "lower": 16.6929,
+          "pct_b": 0.4549,
+          "bandwidth": 0.1068
         },
         "kdj": {
-          "k": 37.1931,
-          "d": 40.799,
-          "j": 29.9814
+          "k": 32.4479,
+          "d": 36.6538,
+          "j": 24.0363
         },
-        "atr": 0.4492,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 0.4333,
+        "atr_pct": 2.4688,
+        "support": 17.1,
+        "resistance": 17.97,
+        "ma60": 18.5917,
         "volume": {
-          "ratio": 0.3386,
-          "avg_20": 39456098.6,
-          "latest": 13359129.0
+          "ratio": 0.3743,
+          "avg_20": 38091099.85,
+          "latest": 14257745.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 17.47,
+          "ma_long": 17.635,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
@@ -1697,7 +1697,7 @@
       "fundamental": {
         "score": 30,
         "pe_fair": 10,
-        "pe_actual": 583.3334,
+        "pe_actual": 585.0,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1729,13 +1729,13 @@
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 17.1,
+          "high": 17.97,
+          "range_pct": 4.96
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 14.04,
+          "high": 21.06
         }
       },
       "recommendation": {
@@ -1743,8 +1743,8 @@
         "label": "持有觀望",
         "reason": "中鋼指標中性，建議持有觀察",
         "total_score": 42.0,
-        "target_low": null,
-        "target_high": null
+        "target_low": 17.1,
+        "target_high": 17.97
       },
       "sentiment": {
         "score": 50,
@@ -1769,51 +1769,51 @@
       "name": "長榮",
       "industry": "航運-貨櫃",
       "technical": {
-        "price": null,
-        "rsi": 53.8512,
+        "price": 263.0,
+        "rsi": 54.9309,
         "macd": {
-          "macd": 2.0619,
-          "signal": 0.8813,
-          "histogram": 1.1806,
+          "macd": 2.3089,
+          "signal": 1.1166,
+          "histogram": 1.1923,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 272.2438,
+          "middle": 254.5,
+          "lower": 236.7562,
+          "pct_b": 0.7395,
+          "bandwidth": 0.1394
         },
         "kdj": {
-          "k": 76.0409,
-          "d": 76.4158,
-          "j": 75.2911
+          "k": 67.5922,
+          "d": 71.6167,
+          "j": 59.5434
         },
-        "atr": 10.0483,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 9.5082,
+        "atr_pct": 3.6153,
+        "support": 252.33,
+        "resistance": 271.34,
+        "ma60": 251.8833,
         "volume": {
-          "ratio": 0.403,
-          "avg_20": 19456190.0,
-          "latest": 7840586.0
+          "ratio": 0.2816,
+          "avg_20": 19292867.8,
+          "latest": 5433524.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 263.7,
+          "ma_long": 254.5,
           "golden_cross": false,
           "death_cross": false,
-          "bullish": false
+          "bullish": true
         },
-        "tech_score": 50,
-        "verdict": "中性"
+        "tech_score": 60,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 60,
         "pe_fair": 8,
-        "pe_actual": 7.0003,
+        "pe_actual": 7.174,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1831,36 +1831,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 54.0,
+        "total": 56.0,
         "fundamental_score": 60,
         "chip_score": 50,
-        "tech_score": 50,
+        "tech_score": 60,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 252.33,
+          "high": 271.34,
+          "range_pct": 7.23
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 210.4,
+          "high": 315.6
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "長榮指標中性，建議持有觀察",
-        "total_score": 54.0,
-        "target_low": null,
-        "target_high": null
+        "total_score": 56.0,
+        "target_low": 252.33,
+        "target_high": 271.34
       },
       "sentiment": {
         "score": 50,
@@ -1885,51 +1885,51 @@
       "name": "欣興",
       "industry": "PCB-載板",
       "technical": {
-        "price": null,
-        "rsi": 45.4855,
+        "price": 670.0,
+        "rsi": 42.1724,
         "macd": {
-          "macd": -42.512,
-          "signal": -65.7166,
-          "histogram": 23.2046,
+          "macd": -44.2278,
+          "signal": -61.9527,
+          "histogram": 17.7249,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 853.2426,
+          "middle": 684.1,
+          "lower": 514.9574,
+          "pct_b": 0.4583,
+          "bandwidth": 0.4945
         },
         "kdj": {
-          "k": 71.5434,
-          "d": 72.6152,
-          "j": 69.3997
+          "k": 43.3957,
+          "d": 59.2949,
+          "j": 11.5972
         },
-        "atr": 72.2598,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 70.2865,
+        "atr_pct": 10.4905,
+        "support": 606.38,
+        "resistance": 746.95,
+        "ma60": 936.65,
         "volume": {
-          "ratio": 1.0802,
-          "avg_20": 29724836.25,
-          "latest": 32107598.0
+          "ratio": 1.1588,
+          "avg_20": 29957186.65,
+          "latest": 34714810.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 734.2,
+          "ma_long": 684.1,
           "golden_cross": false,
           "death_cross": false,
-          "bullish": false
+          "bullish": true
         },
-        "tech_score": 50,
-        "verdict": "中性"
+        "tech_score": 60,
+        "verdict": "偏多"
       },
       "fundamental": {
         "score": 30,
         "pe_fair": 15,
-        "pe_actual": 33.8669,
+        "pe_actual": 35.1522,
         "yoy_change": null,
         "mom_change": null
       },
@@ -1950,36 +1950,36 @@
         ]
       },
       "total_score": {
-        "total": 43.5,
+        "total": 49.2,
         "fundamental_score": 30,
         "chip_score": 50,
-        "tech_score": 50,
+        "tech_score": 60,
         "industry_score": 65,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 606.38,
+          "high": 746.95,
+          "range_pct": 20.98
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 536.0,
+          "high": 804.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "欣興指標中性，建議持有觀察",
-        "total_score": 43.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 49.2,
+        "target_low": 606.38,
+        "target_high": 746.95
       },
       "sentiment": {
         "score": 50,
@@ -2004,42 +2004,42 @@
       "name": "緯穎",
       "industry": "伺服器-ODM",
       "technical": {
-        "price": null,
-        "rsi": 40.7656,
+        "price": 1485.0,
+        "rsi": 43.6776,
         "macd": {
-          "macd": -62.7812,
-          "signal": -77.9587,
-          "histogram": 15.1775,
+          "macd": -63.0775,
+          "signal": -74.7814,
+          "histogram": 11.7039,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 1738.8279,
+          "middle": 1525.25,
+          "lower": 1311.6721,
+          "pct_b": 0.4058,
+          "bandwidth": 0.2801
         },
         "kdj": {
-          "k": 46.6494,
-          "d": 57.4744,
-          "j": 24.9993
+          "k": 33.5985,
+          "d": 45.604,
+          "j": 9.5876
         },
-        "atr": 124.871,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 120.3289,
+        "atr_pct": 8.103,
+        "support": 1369.67,
+        "resistance": 1610.33,
+        "ma60": 1841.9167,
         "volume": {
-          "ratio": 0.7955,
-          "avg_20": 4481474.1,
-          "latest": 3565153.0
+          "ratio": 0.6771,
+          "avg_20": 4450155.65,
+          "latest": 3013035.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 1524.0,
+          "ma_long": 1525.25,
           "golden_cross": false,
-          "death_cross": false,
+          "death_cross": true,
           "bullish": false
         },
         "tech_score": 50,
@@ -2048,7 +2048,7 @@
       "fundamental": {
         "score": 60,
         "pe_fair": 15,
-        "pe_actual": 13.4159,
+        "pe_actual": 12.6652,
         "yoy_change": null,
         "mom_change": null
       },
@@ -2069,36 +2069,36 @@
         ]
       },
       "total_score": {
-        "total": 55.5,
+        "total": 55.2,
         "fundamental_score": 60,
         "chip_score": 50,
         "tech_score": 50,
         "industry_score": 65,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 1369.67,
+          "high": 1610.33,
+          "range_pct": 16.21
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 1188.0,
+          "high": 1782.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "緯穎指標中性，建議持有觀察",
-        "total_score": 55.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 55.2,
+        "target_low": 1369.67,
+        "target_high": 1610.33
       },
       "sentiment": {
         "score": 50,
@@ -2123,51 +2123,51 @@
       "name": "智邦",
       "industry": "網通設備",
       "technical": {
-        "price": null,
-        "rsi": 45.4516,
+        "price": 1660.0,
+        "rsi": 53.789,
         "macd": {
-          "macd": -17.4678,
-          "signal": -37.5977,
-          "histogram": 20.13,
+          "macd": -8.1594,
+          "signal": -32.5613,
+          "histogram": 24.4019,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 1751.5785,
+          "middle": 1498.5832,
+          "lower": 1245.5879,
+          "pct_b": 0.819,
+          "bandwidth": 0.3376
         },
         "kdj": {
-          "k": 57.1913,
-          "d": 68.7455,
-          "j": 34.0828
+          "k": 54.7393,
+          "d": 59.3304,
+          "j": 45.5572
         },
-        "atr": 138.9789,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 140.2971,
+        "atr_pct": 8.4516,
+        "support": 1451.37,
+        "resistance": 1731.96,
+        "ma60": 1707.9444,
         "volume": {
-          "ratio": 0.6505,
-          "avg_20": 5650026.1,
-          "latest": 3675540.0
+          "ratio": 1.6381,
+          "avg_20": 5892938.95,
+          "latest": 9653197.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 1580.6731,
+          "ma_long": 1498.5832,
           "golden_cross": false,
           "death_cross": false,
-          "bullish": false
+          "bullish": true
         },
-        "tech_score": 50,
+        "tech_score": 55,
         "verdict": "中性"
       },
       "fundamental": {
         "score": 40,
         "pe_fair": 15,
-        "pe_actual": 20.8997,
+        "pe_actual": 22.1392,
         "yoy_change": null,
         "mom_change": null
       },
@@ -2188,36 +2188,36 @@
         ]
       },
       "total_score": {
-        "total": 47.5,
+        "total": 50.8,
         "fundamental_score": 40,
         "chip_score": 50,
-        "tech_score": 50,
+        "tech_score": 55,
         "industry_score": 65,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 1451.37,
+          "high": 1731.96,
+          "range_pct": 16.9
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 1328.0,
+          "high": 1992.0
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "智邦指標中性，建議持有觀察",
-        "total_score": 47.5,
-        "target_low": null,
-        "target_high": null
+        "total_score": 50.8,
+        "target_low": 1451.37,
+        "target_high": 1731.96
       },
       "sentiment": {
         "score": 50,
@@ -2242,51 +2242,51 @@
       "name": "亞德客-KY",
       "industry": "氣動元件-自動化",
       "technical": {
-        "price": null,
-        "rsi": 37.2536,
+        "price": 967.0,
+        "rsi": 41.2667,
         "macd": {
-          "macd": -34.5089,
-          "signal": -35.7373,
-          "histogram": 1.2284,
+          "macd": -32.3905,
+          "signal": -34.8051,
+          "histogram": 2.4146,
           "cross_up": false,
           "cross_down": false
         },
         "bb": {
-          "upper": null,
-          "middle": null,
-          "lower": null,
-          "pct_b": null,
-          "bandwidth": null
+          "upper": 1085.1678,
+          "middle": 1000.5,
+          "lower": 915.8322,
+          "pct_b": 0.3022,
+          "bandwidth": 0.1693
         },
         "kdj": {
-          "k": 43.3692,
-          "d": 55.0842,
-          "j": 19.9392
+          "k": 39.9336,
+          "d": 47.236,
+          "j": 25.3289
         },
-        "atr": 54.5966,
-        "atr_pct": null,
-        "support": null,
-        "resistance": null,
-        "ma60": null,
+        "atr": 53.4416,
+        "atr_pct": 5.5265,
+        "support": 928.89,
+        "resistance": 1035.77,
+        "ma60": 1108.0,
         "volume": {
-          "ratio": 0.7841,
-          "avg_20": 762390.1,
-          "latest": 597814.0
+          "ratio": 0.8363,
+          "avg_20": 755177.1,
+          "latest": 631581.0
         },
         "ma_crossover": {
-          "ma_short": null,
-          "ma_long": null,
+          "ma_short": 966.6,
+          "ma_long": 1000.5,
           "golden_cross": false,
           "death_cross": false,
           "bullish": false
         },
-        "tech_score": 58,
+        "tech_score": 50,
         "verdict": "中性"
       },
       "fundamental": {
         "score": 50,
         "pe_fair": 15,
-        "pe_actual": 17.4888,
+        "pe_actual": 17.3453,
         "yoy_change": null,
         "mom_change": null
       },
@@ -2304,36 +2304,36 @@
         "hot_matches": []
       },
       "total_score": {
-        "total": 51.6,
+        "total": 50.0,
         "fundamental_score": 50,
         "chip_score": 50,
-        "tech_score": 58,
+        "tech_score": 50,
         "industry_score": 50,
         "weights_used": {
-          "fundamental": 0.4,
-          "chip": 0.3,
-          "technical": 0.2,
-          "industry": 0.1
+          "fundamental": 0.3,
+          "chip": 0.25,
+          "technical": 0.3,
+          "industry": 0.15
         }
       },
       "targets": {
         "short_term": {
-          "low": null,
-          "high": null,
-          "range_pct": 0
+          "low": 928.89,
+          "high": 1035.77,
+          "range_pct": 11.05
         },
         "long_term": {
-          "low": null,
-          "high": null
+          "low": 773.6,
+          "high": 1160.4
         }
       },
       "recommendation": {
         "action": "hold",
         "label": "持有觀望",
         "reason": "亞德客-KY指標中性，建議持有觀察",
-        "total_score": 51.6,
-        "target_low": null,
-        "target_high": null
+        "total_score": 50.0,
+        "target_low": 928.89,
+        "target_high": 1035.77
       },
       "sentiment": {
         "score": 50,
